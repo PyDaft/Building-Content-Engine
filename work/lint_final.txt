@@ -1,0 +1,88 @@
+=== p1 flow
+Check | Result | Detail
+No sentence narrates the article itself (maximum 1, as a road-map in the opening) | PASS | 0 found
+Opening lines (title, subtitle, first paragraph) have no dangling "each one" referents | PASS | 0 found
+First paragraph opens from the reader's situation (speaks to "you", or "Imagine...") | PASS | Imagine your team has just finished a two-week test of a new checkout layout
+No staged third-person scene as the opening | PASS | Imagine your team has just finished a two-week test of a new
+Reasoning is joined, not listed (at least 0.6 connectives per 100 words) | PASS | 0.83 per 100 words
+Sentence length: average within range | PASS | avg 23.7
+Sentence length varies (spread above minimum) | PASS | sd 12.0
+Few clipped sentences | PASS | 7%
+Paragraph pickup (advisory): paragraphs opening with a back-reference | INFO | 4%
+Three-item lists (advisory, tool lists are fine) | INFO | 8
+Speaks to the reader directly (you/your count) | PASS | 14
+Sentences name their subject: at most 1 per 150 words open with That/This/Those/These/Both/It/They | PASS | 4: It pauses a landing page test if the bou | Those are the gu
+No "not X, but Y" contrast scaffolds | PASS | 0 found
+Subtitle speaks to the reader's problem, with no tool names or heavy words | PASS | []
+No condescending, lecturing or demeaning tone | PASS | []
+Reader stays "you" (no drift into "a product manager" style third person) | PASS | 0: []
+No "If you have ever..." anywhere | PASS | 0 found
+No stock dramatic-claim phrases (the reviewer judges the rest) | PASS | []
+FIXES: 0 | WARNINGS: 0
+=== p1 voice
+Benchmark | Check | Result
+1 | No brisk-pitch urgency words | PASS []
+1 | No sentence opens with a bare imperative | PASS []
+1 | Opening is not a dictionary definition | PASS *Part 1 of 2*
+2 | No "Most/Many X do Y" templates | PASS []
+2 | No negative or fear phrasing | PASS []
+2 | Passive-voice candidates (review by hand) | PASS 3: The rule raises three practical questions for you: what a guardrail is || The action is what happens when the limi
+2 | No "-ing" participial openers | PASS []
+3 | Every heading is 5 to 8 words | PASS []
+3 | Subtitle is 20 to 30 words | PASS 29
+3 | Subtitle has no undefined jargon (MCP, CLI, token, API) | PASS A test can lift the number you hoped for and still cost you somewhere else. Agreeing two or three limit
+4 | At most two bullet lists, none longer than 5 bullets | PASS 0 lists, 0 bullets
+4 | No chain of fragments (4 words or fewer) | PASS []
+4 | No stacked corporate nominalizations | PASS []
+5 | Zero em or en dashes | PASS 
+5 | Zero banned buzzwords | PASS []
+5 | No stray markdown symbols | PASS 
+5 | No generic-label headings | PASS []
+5 | Bold sentences: at most one per section, five per article | PASS {'intro': 0, '## What Does a Guardrail Metric Actually Guard?': 0, '## How One Checkout Test Reads Wi
+FAILS: 0 | WARNINGS: 0
+=== p1 slop
+SLOP FIXES: 0, WARNINGS: 0
+=== p2 flow
+Check | Result | Detail
+No sentence narrates the article itself (maximum 1, as a road-map in the opening) | PASS | 0 found
+Opening lines (title, subtitle, first paragraph) have no dangling "each one" referents | PASS | 0 found
+First paragraph opens from the reader's situation (speaks to "you", or "Imagine...") | PASS | Imagine your team runs an experiment on a support assistant. Chats started p
+No staged third-person scene as the opening | PASS | Imagine your team runs an experiment on a support assistant.
+Reasoning is joined, not listed (at least 0.6 connectives per 100 words) | PASS | 0.85 per 100 words
+Sentence length: average within range | PASS | avg 24.7
+Sentence length varies (spread above minimum) | PASS | sd 13.8
+Few clipped sentences | PASS | 0%
+Paragraph pickup (advisory): paragraphs opening with a back-reference | INFO | 12%
+Three-item lists (advisory, tool lists are fine) | INFO | 11
+Speaks to the reader directly (you/your count) | PASS | 17
+Sentences name their subject: at most 1 per 150 words open with That/This/Those/These/Both/It/They | PASS | 4: That pass rate fits the structure from P | That is why Part
+No "not X, but Y" contrast scaffolds | PASS | 0 found
+Subtitle speaks to the reader's problem, with no tool names or heavy words | PASS | []
+No condescending, lecturing or demeaning tone | PASS | []
+Reader stays "you" (no drift into "a product manager" style third person) | PASS | 0: []
+No "If you have ever..." anywhere | PASS | 0 found
+No stock dramatic-claim phrases (the reviewer judges the rest) | PASS | []
+FIXES: 0 | WARNINGS: 0
+=== p2 voice
+Benchmark | Check | Result
+1 | No brisk-pitch urgency words | PASS []
+1 | No sentence opens with a bare imperative | PASS []
+1 | Opening is not a dictionary definition | PASS *Part 2 of 2*
+2 | No "Most/Many X do Y" templates | PASS []
+2 | No negative or fear phrasing | PASS []
+2 | Passive-voice candidates (review by hand) | PASS 1: From my perspective, synthetic cases belong in the eval set to widen w
+2 | No "-ing" participial openers | PASS []
+3 | Every heading is 5 to 8 words | PASS []
+3 | Subtitle is 20 to 30 words | PASS 29
+3 | Subtitle has no undefined jargon (MCP, CLI, token, API) | PASS An AI feature can show more chats per user before anyone has checked its answers. A fixed list of test 
+4 | At most two bullet lists, none longer than 5 bullets | PASS 1 lists, 4 bullets
+4 | No chain of fragments (4 words or fewer) | PASS []
+4 | No stacked corporate nominalizations | PASS []
+5 | Zero em or en dashes | PASS 
+5 | Zero banned buzzwords | PASS []
+5 | No stray markdown symbols | PASS 
+5 | No generic-label headings | PASS []
+5 | Bold sentences: at most one per section, five per article | PASS {'intro': 0, '## What Changes When You Edit the Setup?': 0, '## How an Eval Set Becomes a Guardrail':
+FAILS: 0 | WARNINGS: 0
+=== p2 slop
+SLOP FIXES: 0, WARNINGS: 0

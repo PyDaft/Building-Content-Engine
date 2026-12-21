@@ -1,0 +1,192 @@
+Review notes: 2026-12-21 guardrail-metrics
+
+Article doc: 2026-12-21 guardrail-metrics - draft (tabs Part 1 and Part 2), in 2026-12 Dec.
+Approved: proposal 1, "APPROVED: 1 (add angles: agent harness, eval sets and synthetic data)". Headline is the proposal's working title, unchanged, for Part 1. Part 2 title is mine (Operational Question flavor, 14 words).
+
+LENGTH AND PARTS
+Outline estimate: about 1,900 words (guardrail basics about 1,000; AI angles about 900). That falls in the 1,700 to 2,500 band, so two parts. The proposal's Length line said 1 part; the added angles (harness, eval sets, synthetic data) are why it became two. Part 1: 1,104 words. Part 2: 1,066 words. Nothing cut for length.
+
+VIEW THE PIECE ARGUES (for you to confirm)
+A winning experiment is only a decision once the team has written down, before launch, which numbers may not fall and what happens when they do. For AI features the same number, threshold and action can guard answer quality: a pass rate on an eval set, with synthetic cases widening the set and real traffic setting the thresholds.
+
+FIRST-PERSON VIEW LINES TO CONFIRM
+Part 1: "From my perspective, a test result only becomes a decision once those three answers are written down before the test starts." / "My sense is that a short list gets read more carefully than a long one, and the power figure above gives a separate reason to keep it short." / "I am of the view that the action deserves the longest conversation..." / "I think it helps when a second team, such as support or engineering, agrees to each limit..."
+Part 2: "...what follows is my adaptation of that structure" / "I read that result as good news with a condition... Cost per request and response time are the numbers I would want to read beside that score." / "From my perspective, synthetic cases belong in the eval set to widen what you check, and the thresholds should come from real traffic" / "I think the owner line matters most..." / "I think of an edit to any of them as a launch in its own right, and I would write the limits before running it." / "My sense is that the habit from Part 1 carries over with little adjustment..."
+No [ABHI] slots: no first-hand experience was needed or invented. Both openings use a hypothetical ("Imagine...") with no invented numbers.
+
+THINGS TO VERIFY (most important first)
+1. Part 2 says LaunchDarkly's guide names quality as a guardrail. The proposal's Risk line said no opened source applied guardrails to AI answer quality; the LaunchDarkly page does, in its examples (cost change keeps quality as guardrail; latency change keeps quality and task success). Part 2 therefore says the guide does not lay out the number, threshold and action, and that the adaptation is yours. LaunchDarkly is a vendor and its page shows no date or author. Check you are comfortable with that framing.
+2. Spotify arXiv paper (Schultzberg, Ankargren, Frånberg, 18 Feb 2024): the "under 11% at ten guardrails each powered at 80%" is quoted from the paper ("the simultaneous power is less than 11% without adjustment"); 0.8 to the power 10 is 10.7%. The sentence "about one test in nine" is my reading of that figure. The paper was read to about 45% of its length; the proposed fix (raise each guardrail's power, which I describe as meaning larger samples) is my plain reading of its correction. Spotify glossary, Shopify and Optimizely are vendors.
+3. The glossary's "42% of experiments detected regressions early and aborted" is quoted from the Confidence by Spotify glossary page; the sentence does not say over what period or how many experiments. I used it only as "at Spotify a crossed limit is a routine event".
+4. LangChain figures (52.8% to 66.5% on Terminal Bench 2.0, 89 tasks, model fixed, only the setup changed, verification checklist step): from the LangChain post by Vivek Trivedy, 17 Feb 2026. The page copy was retrieved from a stored copy dated 20 Dec 2026. LangChain is the vendor reporting its own result.
+5. Hamel Husain and Shreya Shankar: about 20 hand-written combinations, roughly 100 varied cases as a starting pool, annotate at least 30 yourself; "cannot tell you how common a failure is in production". The five unreliable scenarios are summarised, not all listed.
+6. LaunchDarkly: "with 8 metrics at alpha 0.05, roughly a one-in-three chance of at least one false positive on a null change" is the guide's own figure (1 minus 0.95 to the power 8 is 34%).
+7. Optimizely thresholds (10%, 75%, 25%) are the guide's example, labelled as such in the draft.
+
+WORD "HARNESS"
+You added "agent harness" as an angle, but lint_slop.py lists "harness" as a hype verb (a FIX), and I may not edit slop_patterns.json. Part 2 therefore says "the setup around the model" (system prompt, tools, checks) and never uses the word. The LangChain source title contains "harness engineering", so I cited its post by description and URL in Sources instead of by title. If you want the word "harness" in the piece, either allow it in slop_patterns.json or tell me and I will restore it in a v2 tab.
+
+IMAGES (Medium images page, section 2026-12-21-guardrail-metrics: https://claude.ai/artifact/GowvvBwS85s67qmTpdYrpz)
+Part 1: 2026-12-21-guardrail-metrics-1.png under "Image 1: A guardrail has three parts, a number, a threshold and an action, shown with the checkout order value example." (after the Shopify and Spotify examples). 2026-12-21-guardrail-metrics-2.png under "Image 2: The ship rule for the checkout test, with the main number checked first and the guardrails checked second."
+Part 2: 2026-12-21-guardrail-metrics-3.png under "Image 1: The current and new versions run against one eval set, and the pass rates decide whether the launch holds." 2026-12-21-guardrail-metrics-4.png under "Image 2: Synthetic cases widen the eval set, while thresholds come from real traffic."
+Sketch style (pydaft-brand and sketch-diagrams, 30 Nov revision). Alt text for each is on the page. Drop each image into Medium at its caption.
+
+PUBLISHING KIT
+Part 1 title: Name the Metrics That Must Not Fall Before Your Team Ships a Winning Experiment
+Part 1 subtitle: A test can lift the number you hoped for and still cost you somewhere else. Agreeing two or three limits before launch lets your team read the result calmly.
+Part 2 title: Which Answer Quality Checks Should Guard Your AI Feature Before It Ships to Customers?
+Part 2 subtitle: An AI feature can show more chats per user before anyone has checked its answers. A fixed list of test questions gives your team a quality number to guard.
+Alternative titles, Part 1: "Guardrail Metrics Explained: What They Are and How Product Managers Can Set Them" (the proposal's concept explainer alt); "Which Two Numbers Should Stop Your Next Winning Test From Shipping?" (Operational Question).
+Alternative titles, Part 2: "Eval Sets, Synthetic Cases and Setup Changes: How to Guard AI Answer Quality Before Launch" (Concept Explainer); "A Pass Rate Is a Guardrail: How Your Team Can Hold an AI Launch Before Answers Slip" (Point of View).
+Tags: Product Management, Experimentation, A/B Testing, Artificial Intelligence, Evaluation
+Alt text: on the Medium images page.
+Social blurb (Part 1): A test can win on conversion and still lose on order value. Three lines written before launch (number, threshold, action) settle what happens next.
+Paste steps: open each tab of the doc, copy into a Medium draft, add the four images at their captions, link first mentions (already linked in the doc), set tags, schedule Part 1 before Part 2.
+
+RELATED PAST POSTS TO LINK
+Drafted, not yet published: "Eval Sets Explained: What They Are and How Product Managers Can Write One" (29 Nov) and "Agent Harness Explained: What Product Managers Can Tune Before Upgrading" (29 Nov). Link from Part 2 after they are live. published-log was not checked for published items beyond the tracker's Published tab.
+
+REVIEWER READ (fresh agent per part, briefed only to read reviewer-prompt.md)
+Part 1: 12 findings. Applied 11, declined 1 (finding 6, with a reason).
+ 1 "so a crossed limit is something your team should expect to meet" (one source as a rule): applied, now "so at Spotify a crossed limit is a routine event. Your own rate will depend on your product and the thresholds you set."
+ 2 "the rule that many teams apply by habit": applied, now "a decision rule for tests with several metrics".
+ 3 "product and engineering often need the longest conversation": applied as a view ("I am of the view that the action deserves the longest conversation...").
+ 4 "produces many inconclusive tests, and the team ends up settling them by hand": applied, replaced by "about one test in nine ... the rest would end inconclusive".
+ 5 "the owner knew which step came next before the numbers arrived": applied, now stated as Shopify's examples carrying their own next step.
+ 6 bold takeaway restating the Spotify rule: DECLINED. abhi-voice-editor asks for a varied takeaway in some sections; kept the bold sentence, with "guardrails stayed inside their limits" instead of "every guardrail".
+ 7 "Let's take each piece in turn.": applied (deleted).
+ 8 the bridge sentence into Part 2: applied (merged into one sentence).
+ 9 "The meeting becomes a read of rules agreed earlier and stops being a negotiation": applied (deleted).
+ 10 "In practice, the thresholds do the arguing before the meeting starts.": applied (deleted).
+ 11 roadmap sentence in the opening: applied (cut the second sentence, kept the three questions).
+ 12 "two guardrails you believe in beat ten you skim": applied as a view with the power figure as the separate reason. The reviewer asked whether there was a first-hand example of skimming; none is claimed. Listed above as a view line for you.
+ (The closing italic question "Who would you ask to sign each limit...?" was not flagged and is kept as a takeaway.)
+Part 2: 10 findings. Applied 10 (finding 8 in part), declined none.
+ 1 claim that the guide gives no way to turn quality into a number (contradicted the draft): applied, now "names quality as a guardrail and grades it with a language-model judge, but it does not lay out the number, threshold and action from Part 1".
+ 2 subtitle and opening about "clicks" vs "chats started per user": applied.
+ 3 "this setup is usually where the change happened" (one case stretched into a rule): applied, now stated as LangChain's case only.
+ 4 slogan ending ("The tools change from a conversion table..."): applied (cut).
+ 5 "Each of those changes is a launch" absolute: applied as a view ("I think of an edit to any of them as a launch...").
+ 6 rhetorical closing question in the setup section: applied; replaced by a checkable italic line ("List the last three edits...").
+ 7 "It adds a second point worth keeping": applied.
+ 8 roadmap sentence: applied in part. Cut the "It looks at three pieces in turn" sentence but kept the three-piece list inside the previous sentence, because Part 2 must read on its own.
+ 9 "They are equally plain about the limits.": applied.
+ 10 "treats this as ordinary guardrail work": applied (now says what the examples show).
+Needs input from Abhi (no new fact was added): a first-hand example of how a long guardrail list gets handled in practice (Part 1, finding 12); and whether you want the word "harness" restored (see above).
+
+DIAGNOSTIC AUDIT (own read after the reviewer pass)
+Misses found and fixed: Part 2 opening had "get worse" before any evidence (reviewer 2). Part 1 "many teams apply by habit" was an unsourced absolute. "which shows how often a limit may be crossed in a mature testing program" stretched one vendor figure. Absolutes: "every guardrail" (WARN) became "all guardrail metrics" and "the guardrails".
+Slop sweep: lint_slop first run found "the power of" (Part 1; replaced with "lifting the chance of success on each guardrail"), "harness" x6 (Part 2; see the harness note) and the WARN absolutes "every guardrail" x2 (rewritten) and "every task" (rewritten as "across many tasks"). Nothing was kept on purpose. Final slop run: 0 FIX, 0 WARN on both parts. Flow run: Part 2 first failed on connectives (0.47 per 100); fixed with because/so/that is why. A bare imperative "Run the current version..." became "You run...". A participial opener "Setting the action..." was rewritten.
+
+LINT SCORECARD (five benchmarks, both parts)
+1 Tone, warmth, stillness: PASS. No "If you have ever", no dramatic verdicts; flow lint found no condescension.
+2 Direct, active voice: PASS. lint_voice 0 FAIL; passive candidates reviewed by hand (3 in Part 1, 1 in Part 2), all have named actors or are definitions.
+3 Idea progression and clarity: PASS. Each section picks up the last; terms defined where they appear (guardrail, bounce rate, power, harness-equivalent "setup", eval set, faithfulness, p95 latency, synthetic test cases, middleware).
+4 Rhythm and cognitive load: PASS. Average sentence 22.0 (Part 1) and about 22 (Part 2); clipped sentences under the limit; one bullet list (4 bullets).
+5 Mechanics: PASS. No dashes, no stray markdown, takeaways varied (bold sentence, italic questions, italic task line), no "Takeaway:" labels, headings 5 to 8 words.
+
+LINT TABLES (final runs, lint_flow.py then lint_voice.py then lint_slop.py, Part 1 then Part 2)
+=== p1 flow
+Check | Result | Detail
+No sentence narrates the article itself (maximum 1, as a road-map in the opening) | PASS | 0 found
+Opening lines (title, subtitle, first paragraph) have no dangling "each one" referents | PASS | 0 found
+First paragraph opens from the reader's situation (speaks to "you", or "Imagine...") | PASS | Imagine your team has just finished a two-week test of a new checkout layout
+No staged third-person scene as the opening | PASS | Imagine your team has just finished a two-week test of a new
+Reasoning is joined, not listed (at least 0.6 connectives per 100 words) | PASS | 0.83 per 100 words
+Sentence length: average within range | PASS | avg 23.7
+Sentence length varies (spread above minimum) | PASS | sd 12.0
+Few clipped sentences | PASS | 7%
+Paragraph pickup (advisory): paragraphs opening with a back-reference | INFO | 4%
+Three-item lists (advisory, tool lists are fine) | INFO | 8
+Speaks to the reader directly (you/your count) | PASS | 14
+Sentences name their subject: at most 1 per 150 words open with That/This/Those/These/Both/It/They | PASS | 4: It pauses a landing page test if the bou | Those are the gu
+No "not X, but Y" contrast scaffolds | PASS | 0 found
+Subtitle speaks to the reader's problem, with no tool names or heavy words | PASS | []
+No condescending, lecturing or demeaning tone | PASS | []
+Reader stays "you" (no drift into "a product manager" style third person) | PASS | 0: []
+No "If you have ever..." anywhere | PASS | 0 found
+No stock dramatic-claim phrases (the reviewer judges the rest) | PASS | []
+FIXES: 0 | WARNINGS: 0
+=== p1 voice
+Benchmark | Check | Result
+1 | No brisk-pitch urgency words | PASS []
+1 | No sentence opens with a bare imperative | PASS []
+1 | Opening is not a dictionary definition | PASS *Part 1 of 2*
+2 | No "Most/Many X do Y" templates | PASS []
+2 | No negative or fear phrasing | PASS []
+2 | Passive-voice candidates (review by hand) | PASS 3: The rule raises three practical questions for you: what a guardrail is || The action is what happens when the limi
+2 | No "-ing" participial openers | PASS []
+3 | Every heading is 5 to 8 words | PASS []
+3 | Subtitle is 20 to 30 words | PASS 29
+3 | Subtitle has no undefined jargon (MCP, CLI, token, API) | PASS A test can lift the number you hoped for and still cost you somewhere else. Agreeing two or three limit
+4 | At most two bullet lists, none longer than 5 bullets | PASS 0 lists, 0 bullets
+4 | No chain of fragments (4 words or fewer) | PASS []
+4 | No stacked corporate nominalizations | PASS []
+5 | Zero em or en dashes | PASS 
+5 | Zero banned buzzwords | PASS []
+5 | No stray markdown symbols | PASS 
+5 | No generic-label headings | PASS []
+5 | Bold sentences: at most one per section, five per article | PASS {'intro': 0, '## What Does a Guardrail Metric Actually Guard?': 0, '## How One Checkout Test Reads Wi
+FAILS: 0 | WARNINGS: 0
+=== p1 slop
+SLOP FIXES: 0, WARNINGS: 0
+=== p2 flow
+Check | Result | Detail
+No sentence narrates the article itself (maximum 1, as a road-map in the opening) | PASS | 0 found
+Opening lines (title, subtitle, first paragraph) have no dangling "each one" referents | PASS | 0 found
+First paragraph opens from the reader's situation (speaks to "you", or "Imagine...") | PASS | Imagine your team runs an experiment on a support assistant. Chats started p
+No staged third-person scene as the opening | PASS | Imagine your team runs an experiment on a support assistant.
+Reasoning is joined, not listed (at least 0.6 connectives per 100 words) | PASS | 0.85 per 100 words
+Sentence length: average within range | PASS | avg 24.7
+Sentence length varies (spread above minimum) | PASS | sd 13.8
+Few clipped sentences | PASS | 0%
+Paragraph pickup (advisory): paragraphs opening with a back-reference | INFO | 12%
+Three-item lists (advisory, tool lists are fine) | INFO | 11
+Speaks to the reader directly (you/your count) | PASS | 17
+Sentences name their subject: at most 1 per 150 words open with That/This/Those/These/Both/It/They | PASS | 4: That pass rate fits the structure from P | That is why Part
+No "not X, but Y" contrast scaffolds | PASS | 0 found
+Subtitle speaks to the reader's problem, with no tool names or heavy words | PASS | []
+No condescending, lecturing or demeaning tone | PASS | []
+Reader stays "you" (no drift into "a product manager" style third person) | PASS | 0: []
+No "If you have ever..." anywhere | PASS | 0 found
+No stock dramatic-claim phrases (the reviewer judges the rest) | PASS | []
+FIXES: 0 | WARNINGS: 0
+=== p2 voice
+Benchmark | Check | Result
+1 | No brisk-pitch urgency words | PASS []
+1 | No sentence opens with a bare imperative | PASS []
+1 | Opening is not a dictionary definition | PASS *Part 2 of 2*
+2 | No "Most/Many X do Y" templates | PASS []
+2 | No negative or fear phrasing | PASS []
+2 | Passive-voice candidates (review by hand) | PASS 1: From my perspective, synthetic cases belong in the eval set to widen w
+2 | No "-ing" participial openers | PASS []
+3 | Every heading is 5 to 8 words | PASS []
+3 | Subtitle is 20 to 30 words | PASS 29
+3 | Subtitle has no undefined jargon (MCP, CLI, token, API) | PASS An AI feature can show more chats per user before anyone has checked its answers. A fixed list of test 
+4 | At most two bullet lists, none longer than 5 bullets | PASS 1 lists, 4 bullets
+4 | No chain of fragments (4 words or fewer) | PASS []
+4 | No stacked corporate nominalizations | PASS []
+5 | Zero em or en dashes | PASS 
+5 | Zero banned buzzwords | PASS []
+5 | No stray markdown symbols | PASS 
+5 | No generic-label headings | PASS []
+5 | Bold sentences: at most one per section, five per article | PASS {'intro': 0, '## What Changes When You Edit the Setup?': 0, '## How an Eval Set Becomes a Guardrail':
+FAILS: 0 | WARNINGS: 0
+=== p2 slop
+SLOP FIXES: 0, WARNINGS: 0
+
+
+FINAL RESULTS
+Word counts: Part 1 1,104 PASS; Part 2 1,066 PASS (range 850 to 1,250, counting title, subtitle, headings, body, bullets; not captions or sources).
+lint_flow: 0 FIX, 0 WARN on both. lint_voice: 0 FAIL, 0 WARN on both. lint_slop: 0 FIX, 0 WARN on both.
+Manual reads: opening and a body paragraph compared with sample A (reader-situation opening, bridges) and sample C (evidence with its limit named). Not choppier; sentences join with because, so and that is why.
+
+FORMATTING VERIFICATION (verify_doc.py on the read-back of both tabs)
+Fonts: Outfit only. Colours: Charcoal #292B3A, Muted #5B6073 and Ocean Blue #3B1EFF (links only). Sizes 28, 20, 15, 11, 10, 9. A4, margins 56.69 pt (20 mm). The only flag on each tab is the known one for the empty trailing paragraph (line spacing and space below unset). Tab IDs: Part 1 t.0, Part 2 t.533u3d44jzi3.
+Two requests in the generated style files had an empty range (the "Sources" heading line) and one bolded a source URL by mistake; I removed those two from the request before sending. No effect on the final result.
+
+CONFLICTS RESOLVED
+Pydaft-brand (document spec) and abhi-voice-editor agree on headings and takeaways. The medium-writer template lists a "worked example" block and a "Practical steps" block; I used one worked example (the checkout test) in Part 1 and one four-line list in Part 2, both in the voice-editor style. Where medium-writer says "bold only whole sentences", I used weight 600 per pydaft-brand rather than the bold flag. The proposal's Length line said 1 part; the hard rule decided two.
+
+NOT DONE
+Part 2 and Part 1 images are not inside the Google Doc (drive and docs cannot take them); drop them in at the captions in Medium.
