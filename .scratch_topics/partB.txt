@@ -1,0 +1,102 @@
+Proposals
+1. How Content Marketers Can Map the Sub-Questions AI Search Asks Before Deciding What to Write
+Type: Deep dive
+Alt title: Query Fan-Out Explained: What It Is and How Content Marketers Can Plan Pages Around It
+Title flavor: main 5 Mechanism / How-To, alt 9 Concept Explainer
+Theme: GTM strategy + GTM tooling and tech   Score: 83.3/100 (timing 6, reach 11.9, learning 30.4, fit 25, visual 10)
+Area: marketing
+Series: AI search visibility (part 1; relates to the 26 Oct citations proposal)
+Builds on: From Rankings to Citations: Why Your Google Rank Says Little About What ChatGPT Cites (chosen 26 Oct; check the Published tab for its status)
+What is new: that piece compared Google rank with what ChatGPT cites; this one covers the step between the question and the citation, where one question becomes many searches, and shows how to list them.
+Length: 1 part (what query fan-out is, one headphone question traced into sub-questions, the 5 to 11 range and the 95% figure, a page-mapping method, where the method stops working)
+Description: When someone asks an AI search tool one question, the tool runs several searches behind it, and most of them are phrasings no keyword tool lists. A team that writes those sub-questions down can see which of them its pages answer.
+Mechanism: An AI search tool splits one question into sub-questions and searches each, so the pages that feed its answer are matched to those sub-questions, which the typed question does not show.
+Angle: A content marketer can take one question buyers ask, write the sub-questions an AI tool is likely to run (the eight variant types in iPullRank's article give a checklist), and mark which ones an existing page answers. The team then writes for the unanswered ones instead of for a single keyword.
+Why now: Ahrefs' 2026 guide, citing Seer Interactive data, reports 9 to 11 fan-out queries per prompt on average and says over 95% of them have no recurring searches, so keyword tools cannot list them.
+Evidence (newest first):
+Despina Gavoyannis, Ahrefs (vendor blog), 2 Mar 2026 (modified 31 May 2026): AI Mode typically makes 5 to 11 searches, and ChatGPT Deep Research made 420 in one example; citing Seer Interactive and Nectiv, an average of 9 to 11 fan-out queries per prompt, with 59% of prompts triggering 5 to 11 and 24% triggering 12 to 19; citing Seer, over 95% of fan-out queries have no recurring searches. Secondhand figures; the last quarter of the page was read through a model summary. https://ahrefs.com/blog/query-fan-out/
+Lazarina Stoy, iPullRank (agency blog), 11 Dec 2025 (modified 26 Oct 2026): defines query fan-out as the map of related questions an AI system generates from one query; names eight variant types (equivalent, follow-up, generalization, specification, canonicalization, language translation, entailment, clarification); reports that AI search queries average 70 to 80 words against 3 to 4 on Google (SimilarWeb research). The last third was read through a model summary. https://ipullrank.com/expanding-queries-with-fanout
+Matt G. Southern, Search Engine Journal, 30 Jul 2025: quotes Google's Robby Stein on AI Mode running related searches behind one question, and says Deep Search can issue dozens or even hundreds of background queries. https://www.searchenginejournal.com/query-fan-out-technique-in-ai-mode-new-details-from-google/552532/
+Aleyda Solis, 25 May 2025: quotes Google's blog, "AI Mode uses our query fan-out technique, breaking down your question into subtopics and issuing a multitude of queries simultaneously"; her headphones example lists 13 sub-queries across comfort, battery, price, reviews and brand comparison, which is her own illustration and not logged output. https://www.aleydasolis.com/en/ai-search/google-query-fan-out/
+Worked example: Let's take the question "Could you suggest Bluetooth headphones with a comfortable over-ear design and long-lasting battery?" Solis lists 13 sub-queries for it. A headphone retailer whose page covers battery life but not comfort or price would answer some of those sub-queries and miss others, and the article can show that gap in one table. Illustrative scenario built on Solis's example.
+From: own research (the Radar idea on AI search budgets pointed to the area); the four pages were opened today.
+Risk: The counts of searches that AI tools run come from SEO vendors citing Seer Interactive and Nectiv, whose reports were not opened; none of the pages reports how often a cited page fails to rank for the typed question; Google's own statements date from 2025; the method gives a way to check coverage, and no source shows it raises citations.
+2. Check Customer Acquisition Cost Payback on Gross Margin Before Comparing an AI Product With Software
+Type: Deep dive
+Alt title: Does Your AI Product's Customer Acquisition Cost Payback Still Hold When Measured on Gross Margin?
+Title flavor: main 8 Checklist, alt 7 Reader Diagnostic
+Theme: GTM strategy + Enterprise AI   Score: 71.6/100 (timing 6, reach 10.2, learning 30.4, fit 15, visual 10)
+Area: GTM
+Series: GTM metrics (follows the gross revenue retention and net revenue retention proposals in the Backlog)
+Builds on: none
+Length: 1 part (the payback formula, one product run at 80% and 52% gross margin, the 16 month median, how to read the result, where the margin figures are only assumptions)
+Description: Customer acquisition cost payback is the number of months of gross profit a company needs to earn back what winning a customer cost. It runs longer on gross profit than on revenue, and longer still for an AI product whose model costs rise with use.
+Mechanism: Payback divides sales and marketing spend by new annual recurring revenue (ARR) times gross margin, so a lower margin stretches the months needed to repay the same spend.
+Angle: A GTM leader can recompute each product line's payback on gross margin and compare it with the 16 month median in the 2026 Benchmarkit data. The team then sets 2027 acquisition budgets on the longer number.
+Why now: Aleph refreshed its payback benchmark page in December 2026, when teams set 2027 budgets, and Digital Applied (updated 4 Dec 2026) and Development Corporate (6 Jul 2026) both tie AI infrastructure cost to lower gross margin.
+Evidence (newest first):
+Team Aleph (vendor), updated December 2026, using Benchmarkit 2026 data (full-year 2025, 342 companies, 198 reporting payback): payback in months equals prior-period sales and marketing spend divided by (new ARR times gross margin %), times 12; median 16 months (18 in 2024), top quartile 6 months or fewer, bottom quartile 24 or more. https://www.getaleph.com/answers/cac-payback-period-saas-2026
+Digital Applied (blog), 13 Jun 2026, updated 4 Dec 2026: says inference "is a variable cost that scales with usage"; uses assumed gross margins of 80% (pure software), 70% (AI-first with routing), 65% (AI-augmented) and 52% (built on a large language model), labelled assumptions and not measured benchmarks; removed an 18 month median on 4 Dec because it could not be traced. https://www.digitalapplied.com/blog/saas-unit-economics-2026-cac-ltv-payback-reference
+John Mecke, Development Corporate, 6 Jul 2026: commentary on the Benchmarkit report with the same 16 month median; says AI feature infrastructure cost is compressing gross margin without a revenue offset, and that 67% of B2B software companies with AI features do not charge for them separately. https://developmentcorporate.com/saas/2026-saas-benchmarks-the-ai-monetization-gap-ma-buyers-are-missing/
+Worked example: Let's take a company that spends $1,000,000 on sales and marketing and adds $1,200,000 of new ARR. At 80% gross margin, payback is 1,000,000 / (1,200,000 x 0.80) x 12 = 12.5 months. At 52% gross margin the same spend takes 1,000,000 / (1,200,000 x 0.52) x 12 = 19.2 months, which is above the 16 month median. Illustrative scenario; the formula is Aleph's and the 52% margin is Digital Applied's assumption.
+From: own research; the three pages were opened today.
+Risk: Aleph and Mecke rest on one dataset (Benchmarkit), which was not opened; the AI margin tiers are assumptions and not measurements, so the article has to say so; no source gives payback by gross margin for real AI products; reach is modest.
+3. Are You Checking an AI Judge Against Human Reviewers Before Trusting Your AI Feature's Quality Scores?
+Type: Deep dive
+Alt title: AI Judges Explained: What They Are and How Product Managers Can Check One
+Title flavor: main 7 Reader Diagnostic, alt 9 Concept Explainer
+Theme: Product management + Enterprise AI   Score: 87.1/100 (timing 6, reach 11.9, learning 34.2, fit 25, visual 10)
+Area: product management
+Series: AI evals (follows the eval sets and eval results pieces)
+Builds on: Eval Sets Explained: What They Are and How Product Managers Can Write One; How Product Managers Can Use Eval Results to Improve a Feature (both on the Published tab, drafted)
+What is new: those pieces cover writing a test set and using its results; this one covers checking the AI judge that scores the answers, using a human sample.
+Length: 1 part (what an AI judge is, one refund assistant sampled against two reviewers, the 80% rule of thumb and why raw agreement can mislead, how many human ratings to collect, three questions for the team)
+Description: Many teams grade an AI feature's answers with a second AI model, called a judge. A sample of human ratings shows how often the judge agrees with people, which tells a team whether its quality scores can guide a release.
+Mechanism: An AI judge is a measuring tool, so it needs the check any tool needs: compare its readings with a trusted reference, here human reviewers, on a sample and by criterion before relying on it.
+Angle: A product manager can pull 50 to 100 real conversations, have two people score each with the same rubric, and compare their scores with the judge's on each criterion. The team then rewrites the rubric where agreement is low and repeats the check.
+Why now: Splunk's August 2026 evals series reports off-the-shelf judges agreeing with domain experts only 64 to 68% of the time, and a May 2026 Stanford preprint gives a way to size the human sample.
+Evidence (newest first):
+Pratik Bhavsar, Splunk (vendor), 27 Aug 2026: strong judges reach 80% or more agreement with human evaluators on general tasks, and off-the-shelf judges agree with domain experts 64 to 68% of the time (the page cites an arXiv paper, 2410.20266, which was not opened); a basic prompt reached about 60% agreement and a refined one 75 to 80%. https://www.splunk.com/en_us/blog/learn/evals-llm-as-judge.html
+Jane Paik Kim, Stanford University, arXiv 2605.16354v1, 8 May 2026 (preprint, not peer reviewed): treats judge ratings as a supplement and has humans rate a subsample; in one sizing example with an R-squared (squared correlation between judge and human ratings) of 0.70, 2,000 judge ratings need only 65 human ratings for a target that would take 200 human ratings alone; criticizes validating a judge on agreement alone. https://arxiv.org/pdf/2605.16354
+Amplitude (vendor page, no byline or date): sample 50 to 100 real interactions, have two reviewers score each independently with the same rubric, compare agreement for each criterion, typically above 80%, and use a judge model different from the one being tested. https://amplitude.com/explore/product/llm-as-a-judge
+Worked example: Let's take a refund assistant. A judge scores 100 conversations on the criterion "states the refund rule correctly", and two reviewers score the same 100. The judge matches the reviewers on 78 of 100, below the 80% rule of thumb, so the team adds two disputed conversations to the judge's instructions and checks again, reaching 86 of 100. Illustrative scenario; the threshold comes from Amplitude.
+From: own research; the three sources were opened today.
+Risk: Amplitude's page is a vendor page with no date; the 80% threshold is a rule of thumb and not a standard; the Stanford paper is a preprint about rating studies in general and not about AI product features; the 64 to 68% figure is secondhand; the drafted answer-quality-check piece (2 Dec) may already touch on judges, so check it before drafting.
+4. Microsoft, Anthropic and Google Plan January Term Changes, Leaving Ops Teams to Check Each One
+Type: Trend, 3 cases
+Alt title: Microsoft's 25,000-Credit Copilot Pack Costs $250 From January 1: Have You Checked Your Renewal Date?
+Title flavor: main 4 Warning / Deadline, alt 3 Operational Question
+Theme: GTM strategy + Enterprise AI   Score: 70.5/100 (timing 7, reach 11.9, learning 26.6, fit 15, visual 10)
+Series: AI vendor terms (follows the 30 Dec agent access proposal, now in the Backlog)
+Builds on: none
+Length: 1 part (the three cases on one timeline, what each changes and who can still choose, how an ops team can list contracts, settings and tools against each date, three questions)
+Description: Microsoft ends the 20% discount on its 25,000-credit Copilot pack on 1 January, and Anthropic turns Claude Sheets on by default for eligible Enterprise organizations on 6 January. Google is reported to be adding a permission rule for AI agents in six ad products in January.
+Mechanism: Vendors apply new prices, defaults and access rules from a fixed January date, and an account that has not renewed or chosen a setting before that date takes the new terms.
+Angle: An ops lead can list each vendor change with its start date, check which contracts, settings and tools fall on each side of it, and act before the date. The team ends the month knowing which terms already apply and which it can still choose.
+Why now: Microsoft's change starts tomorrow, 1 January 2027, Anthropic's default follows on 6 January, and the newest report of Google's rule is dated 24 December 2026.
+Evidence (newest first):
+Google, reported 22 to 24 Dec 2026 (the Ad Manager notice was reported 17 to 18 Dec): customers "must not use any autonomous browser environments, AI agents, agentic browsers" except as Google expressly permits, in six products (Display & Video 360, Search Ads 360, Campaign Manager 360, Google Ad Manager, Ad Manager 360, Authorized Buyers); timing is "January 2027" with no day or grace period; automation stays allowed through Google's APIs or an authorized integration. Google Ads is not on the list, and Google's Ginny Marvin said it has "similar restrictions" but no blanket ban. Kole Ogundipe, The Keyword, 24 Dec (https://thekeyword.co/news/google-ai-agents-dv360-ban) and LDS Team, Let's Data Science, 22 Dec, citing The Decoder (https://letsdatascience.com/news/google-to-ban-ai-agents-from-its-ad-platforms-from-january-2-36cec848). Neither saw Google's notice. Case from the 30 Dec proposal, reopened today.
+Microsoft, notice dated 16 Dec per TechTarget (eWeek says 4 Dec): from 1 Jan 2027 the 25,000-credit Copilot Credit capacity pack goes from $200 to $250 per tenant per month for new purchases and renewals, which ends a 20% discount against the $0.01 per credit pay-as-you-go rate; Channel Insider adds that Microsoft removes the partner (CSP) margin on the packs and ends new pre-purchase plan sales through CSP, direct online and MCA-E. Tim Murphy, TechTarget, 22 Dec (https://www.techtarget.com/news/microsofts-25-price-hike-weakens-case-for-prepaid-copilot-credits/886632/); Kezia Grace Jungco, Channel Insider, 23 Dec (https://www.channelinsider.com/channel-business/news-microsoft-copilot-credit-pack-csp-margin/); David Berry, Directions on Microsoft, 21 Dec (https://www.directionsonmicrosoft.com/in-brief/microsoft-overhauls-copilot-credit-plans-jan-1-2027/). Microsoft's own notice was not opened.
+Anthropic, 17 Dec 2026 (changelog): Claude Sheets is generally available on all plans, and "On Enterprise plans, Claude Sheets turns on by default on January 6 for eligible organizations that haven't chosen a setting." Rajesh Beri, 20 Dec, adds Whiteboards, Motion and certified queries and a "Keep disabled" setting; his account of Anthropic's admin guide was not checked against it. https://claude.com/changelog/claude-sheets-is-generally-available and https://www.beri.net/article/claude-sheets-whiteboards-motion-ga-enterprise-default-on-january-6-2027-keep-disabled-connected-sheets-data-visibility-no-macros-hipaa-cmek-zdr-admin-checklist
+From: Briefing (the Microsoft and Anthropic items), Backlog (the Google case, row 172, not edited) and own research; the pages named above were opened today except Google's and Microsoft's own notices.
+Risk: The three cases differ in kind (a price, a default and an access rule), so the shared point is the January start date and not one topic; Google's rule rests on reports of customer notices, with no day given and no source seeing the notice; Microsoft's notice date differs between sources and its own notice was not opened; the Briefing's 16 Feb date for Anthropic auto mode checks was not found on the changelog page and is left out; the Microsoft change starts tomorrow, so the piece loses value if it publishes after 1 January.
+Considered and rejected
+Atlassian's first seat decline and outcome pricing (Radar): pricing was proposed on 25 and 29 Dec, and the four pages were not opened; it needs a new case before it returns.
+GTM engineers choosing command lines over MCP servers (Radar): already drafted from the 19 Nov proposal, with no new case.
+A coherence layer for marketing agents (Radar, Brinker): drafted on 28 Dec.
+Shopping agents and $20 million of Black Friday orders (Radar): proposed on 5 Dec in a similar form, and the sources were not opened.
+A reasoning layer above the CRM (Radar, a16z): proposed on 23 Dec with no new angle.
+Brands putting 12% of digital budgets into AI search while it sends 1% of traffic (Radar): the pages were not opened and the figures come from single vendors; it could become a case in a later trend on AI search measurement.
+PM openings at a four-year high (Radar, Lenny's data): one source, not opened.
+One agent against subagent swarms (Radar): proposed on 17 and 26 Dec, and it stays in the Backlog.
+Customer permission as the next software moat (Radar): overlaps the 30 Dec agent access proposal and fits as a later part of that series.
+Inflated ARR in AI startups (Radar): proposed in a similar form on 23 Dec, and the pages were not opened.
+Product Hunt launches that sell finished work (Radar): three weekly digests from one publisher count as one source.
+Personal always-on agents, with Gemini Agent, Workspace minis, OpenAI Dots, Meta Muse and Claude Duet (Briefing): the cases overlap the 28 Dec piece on agent visitors and were not opened; it needs a new angle.
+SAP with Pigment, Interact with Haiilo, Zeta with Tealium and ZoomInfo with Lavender (Briefing): four deals with no shared mechanism beyond buying data or AI software, and the ZoomInfo date is unconfirmed.
+Claude Opus 5.6 and Sonnet 5.6, Gemini Helium and GPT-6.2 Cyber (Briefing): single launches with vendor figures and no trend.
+Forrester's 2027 B2B predictions and Clay's 33 predictions (Briefing): the Forrester report is paywalled and Clay's page was not read.
+The four 30 Dec proposals (programmatic tool calling, geo experiments, OpenTelemetry tracing, agent access as a granted permission): proposed yesterday and now in the Backlog, with no new angle since.
+Your decision
+Use 1, 2, 3, 4, 2b (the alternative title), custom: followed by your topic and angle, or add (headline: <your title>) after the number.
+APPROVED:
