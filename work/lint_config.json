@@ -1,0 +1,40 @@
+{
+  "_how_to_use": "Each check has a mode: 'fix' (a failure must be fixed before delivery), 'warn' (reported but never blocks) or 'off' (skipped). Numbers are the limits for that check. Edit a value, save, and run the lints again. No code changes needed. Starting ranges come from Abhi's own pieces (CLI vs MCP v3, Loop Engineering) and the Keen, Kopecki and Clyburn transcripts.",
+  "flow": {
+    "narration_max":        {"mode": "fix",  "max": 1},
+    "dangling_each_one":    {"mode": "fix"},
+    "opens_from_reader":    {"mode": "fix"},
+    "staged_scene":         {"mode": "fix"},
+    "connectives_per_100":  {"mode": "fix",  "min": 0.6},
+    "sentence_avg_words":   {"mode": "fix",  "min": 17, "max": 26},
+    "sentence_spread_min":  {"mode": "warn", "min": 8},
+    "clipped_share_max":    {"mode": "fix",  "max": 0.12, "clipped_words": 7},
+    "you_count_min":        {"mode": "fix",  "min": 8},
+    "pointer_openers":      {"mode": "fix",  "per_words": 150, "floor": 3},
+    "not_x_but_y":          {"mode": "fix"},
+    "subtitle_clean":       {"mode": "fix"},
+    "condescending_tone":   {"mode": "fix",  "max": 0},
+    "third_person_drift":   {"mode": "fix",  "max": 2}
+  },
+  "voice": {
+    "urgency_words":        {"mode": "fix"},
+    "bare_imperatives":     {"mode": "fix"},
+    "dictionary_opening":   {"mode": "fix"},
+    "most_x_do_y":          {"mode": "fix"},
+    "fear_phrasing":        {"mode": "fix"},
+    "passive_candidates":   {"mode": "warn", "max": 3},
+    "ing_openers":          {"mode": "fix"},
+    "heading_words":        {"mode": "fix",  "min": 5, "max": 8},
+    "subtitle_words":       {"mode": "fix",  "min": 20, "max": 30},
+    "subtitle_jargon":      {"mode": "fix"},
+    "bullet_lists":         {"mode": "fix",  "max_lists": 2, "max_bullets": 10},
+    "fragments":            {"mode": "fix",  "max": 2},
+    "nominalizations":      {"mode": "fix"},
+    "dashes":               {"mode": "fix"},
+    "buzzwords":            {"mode": "fix"},
+    "takeaway_labels":      {"mode": "off"},
+    "stray_markdown":       {"mode": "fix"},
+    "generic_headings":     {"mode": "fix"},
+    "bold_per_article":     {"mode": "warn", "per_section": 4, "total": 6}
+  }
+}
